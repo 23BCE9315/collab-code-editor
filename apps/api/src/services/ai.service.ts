@@ -43,7 +43,7 @@ export interface AiResponse {
 // ─── Config ───────────────────────────────────────────────────────────────────
 
 const GROQ_API_URL  = "https://api.groq.com/openai/v1/chat/completions";
-const GROQ_MODEL    = "llama-3.3-70b-versatile";
+const GROQ_MODEL = "openai/gpt-oss-120b";
 const TIMEOUT_MS    = 28_000;   // per-attempt timeout
 const MAX_RETRIES   = 2;        // total attempts = MAX_RETRIES + 1
 const RETRY_BASE_MS = 800;      // first retry delay; doubles each time
